@@ -1,0 +1,33 @@
+{
+  "name": "localforge",
+  "version": "0.2.2",
+  "description": "LocalForge - Standalone Local-Only AI Coding Agent Harness powered by Ollama",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/localforge/index.ts",
+  "bin": {
+    "localforge": "bin/localforge.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "localforge": "node bin/localforge.js",
+    "start": "node bin/localforge.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx tests/localforge-tests.ts",
+    "test:localforge": "tsx tests/localforge-tests.ts"
+  },
+  "keywords": [
+    "localforge",
+    "coding-agent",
+    "ollama",
+    "local-llm",
+    "ai-harness"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.23.13",
+    "typescript": "^5.8.3"
+  }
+}
